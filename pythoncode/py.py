@@ -24,9 +24,17 @@
 
 # print (f"this is greter number = {bignumber(a,b,c)}") 
 
-def sumn (n):
-    if n==1 or n==0:
-        return 1
-    return n+sumn(n-1)
-n = int(input("enter a natural number "))
-print (f"sun of n natural number is = {sumn(n)} " )
+# def sumn (n):
+#     if n==1 or n==0:
+#         return 1
+#     return n+sumn(n-1)
+# n = int(input("enter a natural number "))
+# print (f"sun of n natural number is = {sumn(n)} " )
+
+def table (a):
+    t = ""
+    for i in range(1,11,):
+        t += f"{i}*{a}={i*a}  "
+    return t
+a = table(2)
+print(a)
